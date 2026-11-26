@@ -1,0 +1,42 @@
+[package]
+name = "retrogg"
+version = "0.1.0"
+description = "retroGG: a retro game library and RetroArch launcher for the Steam Deck"
+edition = "2021"
+rust-version = "1.80"
+
+[lib]
+name = "retrogg_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset"] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.43", features = ["bundled"] }
+walkdir = "2"
+crc32fast = "1"
+md-5 = "0.10"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+dirs = "5"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+thiserror = "2"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "blocking"] }
+urlencoding = "2"
+gilrs = "0.11"
+keyring = { version = "3", features = ["apple-native", "windows-native", "sync-secret-service", "crypto-rust"] }
+log = { version = "0.4", features = ["std"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "unwind"
+strip = true

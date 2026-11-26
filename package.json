@@ -1,0 +1,25 @@
+{
+  "name": "retrogg",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4400 --host 127.0.0.1",
+    "tauri": "tauri",
+    "qa": "node scripts/qa.mjs http://127.0.0.1:4400/"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-dialog": "^2",
+    "gsap": "^3.13.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.65.1",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0"
+  }
+}

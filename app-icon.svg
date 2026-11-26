@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="224" fill="#0f1012"/>
+  <!-- cartridge -->
+  <path d="M292 214h440a36 36 0 0 1 36 36v430l-60 60H316l-60-60V250a36 36 0 0 1 36-36z" fill="#ecebe6"/>
+  <rect x="330" y="282" width="364" height="300" rx="18" fill="#17181b"/>
+  <text x="512" y="490" text-anchor="middle" font-family="Arial Black, Helvetica, sans-serif" font-weight="900" font-size="190" letter-spacing="-8" fill="#ecebe6">GG</text>
+  <!-- slot line -->
+  <rect x="236" y="800" width="552" height="22" fill="#ff5a36"/>
+  <circle cx="660" cy="640" r="20" fill="#ff5a36"/>
+</svg>

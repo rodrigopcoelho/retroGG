@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-theme="smoke" data-input="pad">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="retroGG: your retro game library and RetroArch launcher for the Steam Deck." />
+    <title>retroGG</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div id="app" class="app">
+      <nav class="rail" id="rail" aria-label="Sections" data-zone="rail"></nav>
+      <main class="stage" id="main" tabindex="-1" data-zone="main">
+        <div class="boot" aria-live="polite">
+          <span class="boot__mark">retro<b>GG</b></span>
+          <span class="boot__slot"></span>
+        </div>
+      </main>
+      <footer class="hints" id="hints" aria-label="Controller buttons"></footer>
+    </div>
+    <div id="layer" class="layer"></div>
+    <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
